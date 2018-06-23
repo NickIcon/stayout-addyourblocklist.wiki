@@ -9,6 +9,8 @@ Want to contribute? **Welcome!**
 Just add your blocklist with a brief description to this wiki by creating a new wiki page. 
 Give it a speaking header.
 
+**KEEP IN MIND THAT ALL YOUR CONTENTS / CODES / LISTS ARE LICENSED WITH "_The Unlicense_".**
+
 After a while your content will be added to /stayout repository!
 
 Explain:

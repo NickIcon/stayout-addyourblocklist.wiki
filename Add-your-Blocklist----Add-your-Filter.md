@@ -3,6 +3,7 @@ Welcome to the stayout-addyourblocklist wiki!
 Want to contribute? **Welcome!**
 
 > I cannot access the wiki, to add my filter / blocklist
+
 ==> just register on github or sig in with your account! 
 
 Just add your blocklist with a brief description to this wiki by creating a new wiki page. 

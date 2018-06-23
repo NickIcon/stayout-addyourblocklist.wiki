@@ -4,7 +4,7 @@ Want to contribute? **Welcome!**
 
 > I cannot access the wiki, to add my filter / blocklist
 
-==> just register on github or sig in with your account! 
+==> just register on github or sign in with your account! 
 
 Just add your blocklist with a brief description to this wiki by creating a new wiki page. 
 Give it a speaking header.
